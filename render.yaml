@@ -19,3 +19,5 @@ services:
         sync: false
       - key: SUPERADMIN_PHONE
         sync: false
+      - key: SUPERADMIN_PASSWORD
+        sync: false
