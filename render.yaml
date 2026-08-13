@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: techfix-erp
+    runtime: node
+    plan: free
+    healthCheckPath: /api/health
+    buildCommand: bash render-build.sh
+    startCommand: cd api && node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: JWT_EXPIRES_IN
+        value: 7d
+      - key: CORS_ORIGINS
+        sync: false
+      - key: SUPERADMIN_PHONE
+        sync: false

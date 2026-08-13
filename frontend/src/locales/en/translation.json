@@ -1,0 +1,16 @@
+{
+  "dashboard": "Dashboard",
+  "ventes": "Sales",
+  "reparations": "Repairs",
+  "decodage": "Decoding",
+  "entretienLogiciel": "Software Maintenance",
+  "finances": "Finances",
+  "abonnements": "Subscriptions",
+  "parametres": "Settings",
+  "accueil": "Home",
+  "retour": "Back",
+  "enregistrer": "Save",
+  "modifier": "Edit",
+  "supprimer": "Delete",
+  "validerPaye": "Mark as Paid"
+}

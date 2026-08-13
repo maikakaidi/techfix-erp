@@ -1,0 +1,16 @@
+{
+  "dashboard": "Tableau de bord",
+  "ventes": "Ventes",
+  "reparations": "Réparations",
+  "decodage": "Décodage",
+  "entretienLogiciel": "Entretien Logiciel",
+  "finances": "Finances",
+  "abonnements": "Abonnements",
+  "parametres": "Paramètres",
+  "accueil": "Accueil",
+  "retour": "Retour",
+  "enregistrer": "Enregistrer",
+  "modifier": "Modifier",
+  "supprimer": "Supprimer",
+  "validerPaye": "Valider Payé"
+}
